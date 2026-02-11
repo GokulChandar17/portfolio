@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Fire Red Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>POKÉMON<br>PORTFOLIO<br>VERSION</h1>
+            <div id="start-menu">
+                <button id="start-button" class="menu-btn">START PORTFOLIO</button>
+                <button id="skills-btn" class="menu-btn">SKILLS</button>
+                <button id="exp-btn" class="menu-btn">EXPERIENCE</button>
+                <button id="edu-btn" class="menu-btn">EDUCATION</button>
+                <button id="contact-btn" class="menu-btn">CONTACT</button>
+            </div>
+        </div>
+
+        <!-- Map Screen (Overworld) -->
+        <div id="map-screen" class="screen hidden">
+            <!-- Locations -->
+            <div id="loc-town" class="map-location" data-section="about">Town<br>(About Me)</div>
+            <div id="loc-lab" class="map-location" data-section="techStack">Lab<br>(Tech Stack)</div>
+            <div id="loc-gym" class="map-location" data-section="skills">Gym<br>(Skills Mastery)</div>
+            <div id="loc-pokedex" class="map-location" data-section="tools">Pokédex<br>(Tools)</div>
+            <div id="loc-safari" class="map-location" data-section="languages">Safari Zone<br>(Languages)</div>
+            <div id="loc-elite4" class="map-location" data-section="education">Elite Four<br>(Education)</div>
+
+            <!-- Dialog Box -->
+            <div id="dialog-box">
+                <div id="dialog-text" class="dialog-content"></div>
+                <div class="dialog-options">
+                    <button class="dialog-btn" id="dialog-yes">Open</button>
+                    <button class="dialog-btn" id="dialog-no">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detail Screen (Content View) -->
+        <div id="detail-screen" class="screen hidden">
+            <h2 id="detail-title">Selection</h2>
+            <div id="detail-content">Details...</div>
+            <button id="back-btn">Back to Map</button>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
